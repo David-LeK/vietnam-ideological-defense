@@ -17,9 +17,9 @@ Access the full content in your preferred language:
 Truy cập nội dung đầy đủ bằng ngôn ngữ bạn chọn:
 
 * **[🇬🇧 English Version: Core Arguments & Facts](core_arguments_en.md)**
-* **[⚡ English Quick Summary: Core Patterns, 8 Fallacies & 18 Actor Groups](summary_en.md)**
+* **[⚡ English Quick Summary: Core Patterns, 8 Fallacies & 26 Actor Groups](summary_en.md)**
 * **[🇻🇳 Bản Tiếng Việt: Luận Điểm Cốt Lõi & Sự Thật](core_arguments_vi.md)**
-* **[⚡ Bản Tóm Tắt Nhanh (Tiếng Việt): Mẫu số chung, 8 Thủ đoạn & 18 Nhóm Đối tượng](summary_vi.md)**
+* **[⚡ Bản Tóm Tắt Nhanh (Tiếng Việt): Mẫu số chung, 8 Thủ đoạn & 26 Nhóm Đối tượng](summary_vi.md)**
 
 ## 🔍 Key Topics / Các Chủ đề Chính
 
